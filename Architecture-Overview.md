@@ -11,9 +11,9 @@ processing and interpreting sensor data.
 
 ### Device-side
 
-* [Hardware](https://github.com/kLabUM/documentation/wiki/Hardware)
-* [Firmware](https://github.com/kLabUM/documentation/wiki/Firmware)
+* [Hardware](https://github.com/open-storm/docs.open-storm.org/wiki/Hardware)
+* [Firmware](https://github.com/open-storm/docs.open-storm.org/wiki/Firmware)
 
 ### Server-side
 
-* [Update system](https://github.com/kLabUM/documentation/wiki/Update-system)
+* [Update system](https://github.com/open-storm/docs.open-storm.org/wiki/Update-system)
