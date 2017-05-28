@@ -1,6 +1,6 @@
 # Open storm documentation
 
-![](https://github.com/kLabUM/documentation/blob/master/docs/img/open_storm_logo.png)
+![](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/open_storm_logo.png)
 
 Welcome to the documentation wiki for _open storm_!
 
