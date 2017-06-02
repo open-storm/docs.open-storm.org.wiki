@@ -1,3 +1,5 @@
+## FAQ
+
 ### Which SoC do I use?
 
 The perfect-cell firmware is designed to work with the [Cypress CY8C58888LTI-LP097](http://www.cypress.com/part/cy8c5888lti-lp097). This is a PSoC 5LP device.
