@@ -55,3 +55,11 @@ The connector should be the 5-pin type.
 *Important note:* If a battery or another external power source is connected to the board, MAKE SURE the power source is set to external. If the board receives power from two sources it can cause irreparable damage to the board.
 
 ![Port setting 2](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/psoc_port_setting_2.jpg)
+
+Now connect to the device.
+
+![Connect to port](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/psoc_port_connect.jpg)
+
+Finally, select `Debug -> Program` and program the device. You should see a message that says `Ready` once the device is successfully programmed.
+
+![Program device](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/psoc_creator_program.jpg)
