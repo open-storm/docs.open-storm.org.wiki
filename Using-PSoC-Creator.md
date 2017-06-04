@@ -42,6 +42,10 @@ First, we need to compile the project on your local machine. Using the toolbar i
 
 Connect the 5-pin programmer to the white 5-pin debug port on the board.
 
+![Debug port](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/IMG_20170602_220604.jpg)
+
+![Programmer plugged in](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/IMG_20170602_220219.jpg)
+
 Let's make sure that the board is recognized. From the toolbar, select `Debug -> Select debug target`.
 
 ![Select debug target](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/psoc_select_debug_target.jpg)
