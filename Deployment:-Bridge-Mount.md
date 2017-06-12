@@ -74,13 +74,13 @@ The following table gives the parts and prices needed to construct mounting fram
 <td>$51.75</td>
 </tr>
 <tr>
-<td>Strut Channel Nuts with Springs, Zinc-Plated, 1-5/8&#8243; High Channel, 1/2-13 Thread Size</td>
-<td>3259T15</td>
-<td>$7.09</td>
+<td>Strut Channel Nuts, Zinc-Plated, 1-5/8&#8243; High Channel, 1/2-13 Thread Size</td>
+<td>3259T44</td>
+<td>$6.71</td>
 <td>12</td>
 <td>5</td>
 <td>12</td>
-<td>$85.08</td>
+<td>$80.52</td>
 </tr>
 <tr>
 <td>Type 316 stainless steel hex head cap screw, 1/2&#8243;-13 thread, 1&#8243; long, fully-threaded</td>
