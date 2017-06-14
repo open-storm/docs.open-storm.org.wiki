@@ -44,4 +44,83 @@
 | Cable glands | 7310K11 | McMaster-Carr | Plastic Submersible Cord Grip, PG Threads, for 0.1"-0.26" Cord OD, PG-7 Knockout Size        | $2.66      |               1 | $2.66          |
 |---------------------------------+-----------+---------------+-----------------------------------------------------------------------------------------+------------+-----------------+----------------|
 
-** Total cost: $400-$410 USD
+** Total cost (Main node): $400 - $410 USD
+
+\\
+
+* Sensors
+
+** Maxbotix Depth Sensor
+|------+--------+----------+----------------------------+------------+-----------------+----------------|
+| Name | ID     | Vendor   | Full name                  | Unit Price | Quantity needed | Per-node Price |
+|------+--------+----------+----------------------------+------------+-----------------+----------------|
+|      | MB7383 | MaxBotix | MB7383 HRXL-MaxSonar-WRLST | $106.95    |               1 | $106.95        |
+|      | MB7384 | MaxBotix | MB7384 HRXL-MaxSonar-WRST  | $149.95    |               1 | $149.95        |
+|      | MB7950 | MaxBotix | WR Mounting Hardware       | $12.00     |               1 | $12.00         |
+|------+--------+----------+----------------------------+------------+-----------------+----------------|
+
+*** Total cost (Depth sensor): $120 - $170 USD
+		
+\\
+	
+** Optical rain sensor						
+|------+-------+---------+--------------------------------------+------------+-----------------+----------------|
+| Name | ID    | Vendor  | Full name                            | Unit Price | Quantity needed | Per-node Price |
+|------+-------+---------+--------------------------------------+------------+-----------------+----------------|
+|      | RG-11 | Hydreon | Model RG-11 Rain Sensor / Gauge      | $49.00     |               1 | $49.00         |
+|      | 2117  | Pololu  | Pololu 12V step-up voltage regulator | $3.49      |               1 | $3.49          |
+|------+-------+---------+--------------------------------------+------------+-----------------+----------------|
+
+*** Total cost (Optical rain sensor): $50 USD
+		
+\\		
+		
+** Atlas Scientific water quality sensors						
+
+*** Water quality probes and circuits
+
+|------+----------------+------------------+-----------------------------------------+------------+-----------------+----------------|
+| Name | ID             | Vendor           | Full name                               | Unit Price | Quantity needed | Per-node Price |
+|------+----------------+------------------+-----------------------------------------+------------+-----------------+----------------|
+|      | ENV-40-EC-K0.1 | Atlas Scientific | Conductivity probe K 0.1                | $144.00    |               1 | $144.00        |
+|      | ENV-40-DO      | Atlas Scientific | Dissolved oxygen probe                  | $198.00    |               1 | $198.00        |
+|      | ENV-40-ORP     | Atlas Scientific | ORP Probe                               | $108.00    |               1 | $108.00        |
+|      | ENV-40-pH      | Atlas Scientific | pH probe                                | $72.00     |               1 | $72.00         |
+|      | PT-1000        | Atlas Scientific | PT-1000 Temperature Probe               | $18.00     |               1 | $18.00         |
+|      | ISCCB          | Atlas Scientific | Electrically Isolated EZO Carrier Board | $33.00     |               5 | $165.00        |
+|      | EZO-EC         | Atlas Scientific | EZO conductivity circuit                | $58.00     |               1 | $58.00         |
+|      | EZO-DO         | Atlas Scientific | EZO dissolved oxygen circuit            | $44.00     |               1 | $44.00         |
+|      | EZO-ORP        | Atlas Scientific | EZO ORP circuit                         | $38.00     |               1 | $38.00         |
+|      | EZO-pH         | Atlas Scientific | EZO pH circuit                          | $38.00     |               1 | $38.00         |
+|      | EZO-RTD        | Atlas Scientific | EZO RTD circuit                         | $26.00     |               1 | $26.00         |
+|------+----------------+------------------+-----------------------------------------+------------+-----------------+----------------|
+
+*** Water quality calibration
+
+|------+-------------+------------------+------------------------------------+------------+-----------------+----------------|
+| Name | ID          | Vendor           | Full name                          | Unit Price | Quantity needed | Per-node Price |
+|------+-------------+------------------+------------------------------------+------------+-----------------+----------------|
+|      | chem-EC-0.1 | Atlas Scientific | Conductivity calibration K 0.1 set | $16.00     |               1 | $16.00         |
+|      | chem-DO     | Atlas Scientific | Dissolved oxygen test solution     | $18.00     |               1 | $18.00         |
+|      | chem-ORP    | Atlas Scientific | ORP 225mV calibration solution     | $18.00     |               1 | $18.00         |
+|      | chem-ORP-S  | Atlas Scientific | ORP storage solution               | $9.00      |               1 | $9.00          |
+|      | chem-pH-10  | Atlas Scientific | pH 10.00 calibration solution      | $9.00      |               1 | $9.00          |
+|      | chem-pH-4   | Atlas Scientific | pH 4.00 calibration solution       | $9.00      |               1 | $9.00          |
+|      | chem-pH-7   | Atlas Scientific | pH 7.00 calibration solution       | $9.00      |               1 | $9.00          |
+|      | chem-pH-S   | Atlas Scientific | pH storage solution                | $9.00      |               1 | $9.00          |
+|------+-------------+------------------+------------------------------------+------------+-----------------+----------------|
+
+*** Water quality field hardware
+
+|------+-------------+------------------+------------------------------------+------------+-----------------+----------------|
+| Name | ID          | Vendor           | Full name                          | Unit Price | Quantity needed | Per-node Price |
+|------+-------------+------------------+------------------------------------+------------+-----------------+----------------|
+|      | 6641T33        | McMaster-Carr    | Coaxial cord BNC male x BNC female for audio/video, 6' long, 50 Ohms                                   | $8.81      |               5 | $44.05         |
+|      | 7119K73        | McMaster-Carr    | Liquid-tight metal conduit fitting straight, zinc, 3/4 trade size                                      | $3.22      |               1 | $3.22          |
+|      | 8068K33        | McMaster-Carr    | High/low temperature liquid-tight flexible conduit UL listed,steel, 3/4 trade size, 0.83" ID, 1.04" OD | $4.50      |               6 | $27.00         |
+|      | 4596K849       | McMaster-Carr    | Thick-wall PVC pipe fitting straight adapter, 2 socket-connect female x 2 NPT female                   | $11.40     |               1 | $11.40         |
+|      | 4596K439       | McMaster-Carr    | Thick-wall PVC pipe fitting for water, bushing reducing adapter, 2 x3/4 NPT                            | $6.93      |               1 | $6.93          |
+|      | 48855K26       | McMaster-Carr    | Thick-wall unthreaded PVC pipe for water 5 feet long, 2 pipe size                                      | $16.76     |               1 | $16.76         |
+|------+-------------+------------------+------------------------------------+------------+-----------------+----------------|
+
+** Total cost (Water quality sonde): $1115.36
