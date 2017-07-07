@@ -1,6 +1,6 @@
 ## Downloading PSoC Creator
 
-First, download and install [PSoC Creator 4.0](http://www.cypress.com/products/psoc-creator-integrated-design-environment-ide) from Cypress' website.
+First, download and install [PSoC Creator 4.1](http://www.cypress.com/products/psoc-creator-integrated-design-environment-ide) from Cypress' website.
 
 When prompted, choose the 'complete' installation.
 
@@ -26,7 +26,7 @@ git clone https://github.com/open-storm/perfect-cell
 
 ## Opening up the project
 
-Open PSoC Creator 4.0. Once inside PSoC Creator, navigate to the perfect-cell directory and open the following file:
+Open PSoC Creator 4.1. Once inside PSoC Creator, navigate to the perfect-cell directory and open the following file:
 
 ```
 ./perfect-cell.cydsn/perfect-cell.cyprj
