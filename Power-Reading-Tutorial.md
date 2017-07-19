@@ -12,13 +12,13 @@
 
 With Charge Controller:
 
-
+(will add later)
 
 
 
 Without Charge Controller:
 
-
+(will add later)
 
 Note: The positive end of the TiePie is the "hook", while the negative end is the alligator clip
 
