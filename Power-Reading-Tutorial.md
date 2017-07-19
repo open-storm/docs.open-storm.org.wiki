@@ -1,17 +1,12 @@
 # How to take a Power Reading
 
-## Equipment Needed:
-Board
-
-TiePie 
-
-Charge Controller (not necessary)
-
-Battery
-
-1 Ohm Resistor
-
-Computer with TiePie Software
+### Equipment Needed:
+* Board
+* TiePie 
+* Charge Controller (not necessary)
+* Battery
+* 1 Ohm Resistor
+* Computer with TiePie Software
 
 ## Schematic:
 
@@ -28,7 +23,7 @@ Without Charge Controller:
 Note: The positive end of the TiePie is the "hook", while the negative end is the alligator clip
 
 
-##Steps:
+## Steps:
 
 1: Connect the board as normal, but leave the negative load wire from the charge controller disconnected from the negative power terminal on the board.
 
