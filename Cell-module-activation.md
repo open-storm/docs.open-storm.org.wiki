@@ -1,4 +1,6 @@
-The following Python code will initialize a client to read and write from the modem:
+After plugging in the cell module and supplying power to the device, push the button labeled "ON/OFF" to the right of the cell module. When the button is pushed, the yellow LED to the left of the cell module should flash.
+
+Next, open up a terminal on your computer and start an interactive Python(3) session. Copy and paste the following code into the interactive section. This code will initialize a client to read and write from the modem:
 
 ```
 import serial
