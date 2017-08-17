@@ -1,4 +1,26 @@
-Open up a terminal on your computer and start an interactive Python(3) session. Copy and paste the following code into the interactive section. This code will initialize a client to read and write from the modem:
+First, create a blank PSoC Creator Project. You do not need any components in the TopDesign. The main.c file should contain only the following code:
+
+```
+#include <device.h>
+
+void main()
+{
+    CyDelay(2000u);
+    CyPmSaveClocks();
+    CyPmHibernate();
+
+    for(;;){
+    }
+}
+```
+
+Build the project and flash it to a board.
+
+Next, connect the USB-TTL pins to the board as shown below:
+
+![Modem serial connections](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/modem_serial_connections.jpg)
+
+Now open up a terminal on your computer and start an interactive Python(3) session. Copy and paste the following code into the interactive section. This code will initialize a client to read and write from the modem:
 
 ```
 import serial
