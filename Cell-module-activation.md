@@ -1,6 +1,4 @@
-After plugging in the cell module and supplying power to the device, push the button labeled "ON/OFF" to the right of the cell module. When the button is pushed, the yellow LED to the left of the cell module should flash.
-
-Next, open up a terminal on your computer and start an interactive Python(3) session. Copy and paste the following code into the interactive section. This code will initialize a client to read and write from the modem:
+Open up a terminal on your computer and start an interactive Python(3) session. Copy and paste the following code into the interactive section. This code will initialize a client to read and write from the modem:
 
 ```
 import serial
@@ -26,6 +24,8 @@ def send_at_command(command,timeout=2):
     print(response)
     return response
 ```
+
+After plugging in the cell module and supplying power to the device, push the button labeled "ON/OFF" to the right of the cell module. When the button is pushed, the yellow LED to the left of the cell module should flash.
 
 When cell modules are first powered on, they will likely need to perform hands-free activation and update firmware. When reading output over serial, wait for the following sequence to appear (assuming that Sprint is being used as the carrier):
 
@@ -75,7 +75,70 @@ In [4]: send_at_command('')
 Out[4]: '#909\r\n\r\n#907\r\n\r\n#916\r\n\x00\r\n#900'
 ```
 
-Next, run the rest of the Python script.
+Next, run the rest of the Python script:
+
+```
+username = "REDACTED"
+password = "REDACTED"
+database = "REDACTED"
+
+# Check registration
+creg = send_at_command('AT+CREG?')
+
+sleep(1)
+
+# Error reporting
+cmee = send_at_command("AT+CMEE=2")
+
+sleep(1)
+
+# Activate IP
+sgstate = send_at_command("AT#SGACT?")
+
+if (not "SGACT: 1,1" in sgstate):
+    sgact = send_at_command("AT#SGACT=1,1",5)
+
+sleep(1)
+
+# Open socket
+sd = send_at_command('AT#SD=1,0,8086,"data.open-storm.org",0,0,1', 10)
+
+sleep(1)
+
+send_at_command('')
+
+sleep(1)
+
+# Send data
+send_at_command("AT#SSEND=1")
+
+sleep(1)
+
+# Write query
+w = send_at_command("GET "
+                    "/query?db={0}&u={1}&p={2}"
+                    "&pretty=true&q=SELECT%20last%28value%29%20from%20sleeptimer"
+                    "%20where%20node_id='GGB006' "
+                    "HTTP/1.1\r\nHost: data.open-storm.org:8086\r\nConnection: "
+                    "Close\r\n\r\n\032".format(database, username, password))
+
+sleep(5)
+
+send_at_command('')
+
+# Read result
+r = send_at_command("AT#SRECV=1,1000")
+
+sleep(1)
+
+# Deactivate IP
+# sgact = send_at_command("AT#SGACT=1,0",2)
+
+sleep(1)
+
+# Close socket
+sh = send_at_command('AT#SH=1')
+```
 
 The output should appear as follows:
 
