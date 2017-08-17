@@ -1,4 +1,6 @@
-First, create a blank PSoC Creator Project. You do not need any components in the TopDesign. The main.c file should contain only the following code:
+The first step in activating cell modules is to contact you cellular service provider and request activation. You will need the MEID (mobile equipment identifier) for each cell module you want to activate.
+
+You will now need to complete the activation manually. Create a blank PSoC Creator Project. You do not need any components in the TopDesign. The main.c file should contain only the following code:
 
 ```
 #include <device.h>
