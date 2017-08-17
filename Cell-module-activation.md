@@ -18,7 +18,7 @@ void main()
 
 Build the project and flash it to a board.
 
-Next, connect the USB-TTL pins to the board as shown below:
+We'll be using a [USB-TTL converter](http://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_TTL-232R_CABLES.pdf) to send commands to the cell module using a computer. Connect the USB-TTL pins to the board as shown below:
 
 ![Modem serial connections](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/modem_serial_connections.jpg)
 
