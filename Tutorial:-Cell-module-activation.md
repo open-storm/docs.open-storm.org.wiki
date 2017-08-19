@@ -2,7 +2,7 @@ The first step in activating cell modules is to contact you cellular service pro
 
 You will now need to complete the activation manually. Create a blank PSoC Creator Project. You do not need any components in the TopDesign. The main.c file should contain only the following code:
 
-```
+```C
 #include <device.h>
 
 void main()
@@ -24,7 +24,7 @@ We'll be using a [USB-TTL converter](http://www.ftdichip.com/Support/Documents/D
 
 Now open up a terminal on your computer and start an interactive Python(3) session. Copy and paste the following code into the interactive section. This code will initialize a client to read and write from the modem:
 
-```
+```python
 import serial
 from time import sleep
 
@@ -73,7 +73,7 @@ When cell modules are first powered on, they will likely need to perform hands-f
 
 Using a Python interactive session, the output should look as follows:
 
-```
+```python
 In [2]: send_at_command('')
 
 Out[2]: ''
@@ -101,7 +101,7 @@ Out[4]: '#909\r\n\r\n#907\r\n\r\n#916\r\n\x00\r\n#900'
 
 Next, run the rest of the Python script:
 
-```
+```python
 username = "REDACTED"
 password = "REDACTED"
 database = "REDACTED"
@@ -153,12 +153,7 @@ send_at_command('')
 # Read result
 r = send_at_command("AT#SRECV=1,1000")
 
-sleep(1)
-
-# Deactivate IP
-# sgact = send_at_command("AT#SGACT=1,0",2)
-
-sleep(1)
+sleep(2)
 
 # Close socket
 sh = send_at_command('AT#SH=1')
