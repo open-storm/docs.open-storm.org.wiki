@@ -167,7 +167,7 @@ int main(void)
 ```
 
 ## Code Explanation
-The `<device.h>` file must be included to use function calls from Cypress' built-in-components (including the pins and the ADC). If you are familiar with C programing, you may have also noticed that we included `<stdlib.h>` to support string operations.
+The `<project.h>` file must be included to use function calls from Cypress' built-in-components (including the pins and the ADC). If you are familiar with C programing, you may have also noticed that we included `<stdlib.h>` to support string operations.
 
 > Note: Header files, those ending in ".h", allow for the use of functions already written by others. By including the header file at the of your main.c file, you are able to call functions described inside the file. For example, stdio.h allows us to use sprintf() to format our strings.
 
