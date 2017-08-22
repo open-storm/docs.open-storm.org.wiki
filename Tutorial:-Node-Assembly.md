@@ -226,11 +226,11 @@ firmware.
   * Fasten the Maxbotix depth sensor in place using the 3/4" lock nut.
 
   * Connect the Maxbotix analog signal cable (white) to the pin on the
-    breakout board labeled ``P12.3''.
+    breakout board labeled ''P12.3''.
 
-  * Connect the Maxbotix power cable (red) to the pin labeled ``VDD3
+  * Connect the Maxbotix power cable (red) to the pin labeled ''VDD3
     P12.4''.
-  * Connect the Maxbotix ground cable (black) to a pin labeled ``GND''.
+  * Connect the Maxbotix ground cable (black) to a pin labeled ''GND''.
   
 * Connect the solar charger to the node components.
 
@@ -252,9 +252,9 @@ firmware.
   * Using a PSoC programmer, flash the breakout board with the provided
     firmware.
 
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160414_171316.jpg" width="600">
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190959.png" width="300">
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160415_200851.png" width="300">
+<a target="_blank" href="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160414_171316.jpg"><img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160414_171316.jpg" width="600"></a>
+<a target="_blank" href="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190959.png"><img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190959.png" width="300"></a>
+<a target="_blank" href="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160415_200851.png"><img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160415_200851.png" width="300"></a>
 
 If the device is assembled and programmed correctly, a blue LED should begin
 flashing to indicate that the device is awake. After the LED flashes, the board
