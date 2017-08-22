@@ -1,15 +1,17 @@
-This section provides step-by-step instructions for constructing and programming
-the sensor node. In Section A, instructions for preparing the enclosure are
-given. Section B provides instructions for preparing the solar panel mount.
-Section C provides instructions for preparing the solar charge controller.
-Section D provides instructions for preparing the central breakout board and the
-Maxbotix sensor. Section E provides instructions for assembling the complete
-node using the components prepared in Sections A-D. With the exception of
-Section E, all preceding tasks can be completed in parallel.
+# Node assembly
 
-## Preparing the enclosure
+This tutorial provides step-by-step instructions for constructing and programming
+the sensor node. In Section 1, instructions for preparing the enclosure are
+given. Section 2 provides instructions for preparing the solar panel mount.
+Section 3 provides instructions for preparing the solar charge controller.
+Section 4 provides instructions for preparing the central breakout board and the
+Maxbotix sensor. Section 5 provides instructions for assembling the complete
+node using the components prepared in Sections 1-4. With the exception of
+Section 5, all preceding tasks can be completed in parallel.
 
-### Preparing the enclosure for the solar panel mount
+## 1. Preparing the enclosure
+
+### 1a. Preparing the enclosure for the solar panel mount
 
 In this step, the rim of the enclosure will be drilled to accommodate the solar
 panel mount. The locations of the rim holes will first be marked using a set of
@@ -34,11 +36,11 @@ calipers and a drawing utensil.
 
 ### Preparing the sensor and cable holes}
 
-![Case bottom view](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/case_bottom_view.png)
+<img src="https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/case_bottom_view.png" width="400">
 
-![Case side view](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/case_side_view.png)
+<img src="https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/case_side_view.png" width="400">
 
-_Bottom and side views of the enclosure with relevant dimensions. The
+**[Fig. 1]** _Bottom and side views of the enclosure with relevant dimensions. The
   bottom view shows the locations of the rim screw holes (1/8'' drill bit), the
   gland hole (1/2'' drill bit), and the hole for the Maxbotix depth sensor (1
   1/16'' hole saw arbor)._
@@ -47,9 +49,9 @@ In this step, the holes for the cable glands and sensors will be drilled into
 the bottom of the enclosure. Depending on how many sensors are used, the number of drill
 holes may change. For this example, we will drill one gland hole (for the solar
 panel power cable), and one large hole for mounting the maxbotix sensor. This
-step may be made easier by preparing a ``drill jig'' using a metal plate.
+step may be made easier by preparing a "drill jig" using a metal plate.
 
-Prepare a drill jig that templates the location of the sensor and gland holes in accordance with the schematic shown in Figure ref{case_bottom_view}. Place the jig flush with the bottom face of the enclosure, such that the bottom edge of the jig is resting on the ``foot'' of the enclosure, and the lateral edges of the jig align with the seams of the enclosure. The center points of the drill holes can now be marked using the jig as a template.
+Prepare a drill jig that templates the location of the sensor and gland holes in accordance with the schematic shown in _Figure 1_. Place the jig flush with the bottom face of the enclosure, such that the bottom edge of the jig is resting on the "foot" of the enclosure, and the lateral edges of the jig align with the seams of the enclosure. The center points of the drill holes can now be marked using the jig as a template.
 
 * Place the enclosure on a tabletop with the lid facing up and the latch on
   the right side. Using the drill jig, mark the center points of each drill hole location.
@@ -58,22 +60,24 @@ Prepare a drill jig that templates the location of the sensor and gland holes in
 *  Next, use a 1 1/16'' drill bit to drill the hole for the ultrasonic depth sensor.
 *  Fasten the PG7 glands to their corresponding holes.
 
-After drilling, the enclosure should appear as in Figure ref{case_views}.
+After drilling, the enclosure should appear as in _Figure 1_.
 
 ## Assembling the solar panel mount
 
 ![Panel mount: flat](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/panel_mount_flat.png)
 
+**[Figure 2]** _The solar panel mount before cutting._
+
 In this step, the solar panel mount will be constructed by drilling and bending
 a 5 x 18'' stainless steel sheet, and the solar panel will be attached to the mount.
 
 * Using a permanent marker, mark the fold lines and drill holes on the steel
-  mounting plate according to the schematic shown in Figure \ref{panel_mount_flat}. The
+  mounting plate according to the schematic shown in _Figure 2_. The
   uppermost fold line should be drawn 1'' from the top edge of the plate, while
   the bottom fold line should be drawn 9 3/4'' from the top edge of the plate.
 
 * Drill hole locations can be indented into the surface of the plate using a
-  hammer and chisel.
+  center punch or a hammer and chisel.
 
 * After marking all of the holes and fold lines on the steel plate, use a 3/16''
   drill bit to drill the screw holes.
@@ -91,11 +95,11 @@ a 5 x 18'' stainless steel sheet, and the solar panel will be attached to the mo
   * Bend the plate upwards along the upper fold line.
 
   * Repeat this process with the bottom fold line. The bent solar panel
-    should resemble the schematic in Figure \ref{panel_mount_bent}.
+    should resemble the schematic in _Figure 3_.
 
   * After bending, trim the extra material from the bottom of the mounting
     plate using a saw or a set of tin snips. Extra material is indicated by the
-    hatched region in Figure \ref{panel_mount_flat}).
+    hatched region in _Figure 2_).
 
 *  Fasten the solar panel to the mounting plate’s four central screw holes using
   four 4-40 thread size toothed hex nuts. The solar panel’s power cable should
@@ -116,8 +120,10 @@ a 5 x 18'' stainless steel sheet, and the solar panel will be attached to the mo
 
 The solar panel mount should now be attached to the enclosure as shown in Figure \ref{panel_mount_on_enclosure}.
 
-![Panel mount: bent](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/panel_mount_bent.png)
-![Panel mount: on enclosure](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/panel_mount_on_enclosure.png)
+<img src="https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/panel_mount_bent.png" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/panel_mount_on_enclosure.png" width="400">
+
+**[Fig. 4]** _Left: Solar panel mount after bending. Right: Panel mount on enclosure_
 
 ## Preparing the solar charger
 
@@ -137,20 +143,6 @@ solar charger (without battery) can be seen in Figure \ref{charge_controller}.
   cable gland, heat shrink tubing can be used to increase the thickness of the
   cable.
 * After pulling the power cable through the gland, attach the negative and positive ends of the wire to the 2.1mm plug-to-screw terminal block.
-
-% \begin{figure*}[!htb]
-% \centering
-% \subfloat[Solar charge controller]{\includegraphics[width=3in, angle=270, trim={0in, 0.5in, 5in, 6in}, clip]{./img/20160413_191546}%
-% \label{charge_controller}}
-% \hfil
-% \subfloat[Breakout board with cellular module]{\includegraphics[width=3in, angle=270, trim={1.5in, 0.5in, 1.5in, 1in}, clip]{./img/20160413_191556}%
-% \label{breakout_board}}
-% \caption{Sensor node electronic components. On the left, the charge controller
-%   is shown with the load and battery terminals connected. On the right, the
-%   breakout board is shown with the cellular module, PCB antenna, Maxbotix
-%   sensor, and power cables connected.}
-% \label{electronic_components}
-% \end{figure*}
 
 ## Preparing the board and sensors
 
@@ -175,24 +167,6 @@ and depth sensor attached can be seen in Figure \ref{breakout_board}.
   * Solder a black wire to Pin 7 (the DC return pin, GND).
 
 ## Final assembly
-
-% \begin{figure*}[!htb]
-% \centering
-% \subfloat[Bottom view]{\includegraphics[width=3in, angle=270, trim={1in, 1in, 1in, 1in}, clip]{./img/20160415_200851}%
-% \label{node_side_view}}
-% \hfil
-% \subfloat[3/4 view]{\includegraphics[width=3in, angle=270, trim={1in, 1in, 1in, 1in}, clip]{./img/20160413_190959}%
-% \label{node_profile_view}}
-% \hfil
-% \subfloat[Inside view]{\includegraphics[width=3in, angle=270, trim={1in, 1in, 1in, 1in}, clip]{./img/20160414_171316}%
-% \label{node_internals}}
-% \caption{Completed sensor node. On the left, a bottom view of the sensor node is
-% shown, with the Maxbotix sensor visible in the center. In the center, a 3/4 view
-% of the sensor node is shown. On the right, the inside of the sensor node is
-% shown, with the breakout board in the center, the solar charger and PCB antenna
-% on the left, and the battery on the right.}
-% \label{completed_node_views}
-% \end{figure*}
 
 In this step, the components prepared in the previous steps are combined to form
 the complete sensor node: (i) components are mounted to the enclosure, (ii)
