@@ -33,8 +33,8 @@ Reversing the connection will cause the actuator to retract.
 
 The second core component of controlling a valve is a mechanical relay. By using a relay, the process of connecting the Power Wires to a battery can be done electronically.  
 
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig4a.png" width="400">
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig4b.png" width="400">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig4a.png" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig4b.png" width="300">
 
 **[Fig. 4] 12 Volt DC Relay (Left) and Relay circuit diagram (Right)**
 
@@ -76,8 +76,8 @@ First, we start with a pre-biased transistor, which is a transistor with built-i
 - Connect the Base pin (B) to the signal pin from the microcontroller
 - Connect the Emitter pin (E) to Ground / the negative pin of the battery.
 
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig7a.png" width="400">
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig7b.png" width="400">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig7a.png" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig7b.png" width="300">
 
 **[Fig. 7] A previous prototype board with external resistors. Top view (Left) and Bottom view (Right)**
 
