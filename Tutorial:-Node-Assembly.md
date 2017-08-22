@@ -65,7 +65,7 @@ Prepare a drill jig that templates the location of the sensor and gland holes in
 
 After drilling, the enclosure should appear as in the image below.
 
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190915.jpg" width="600">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190915.png" width="600">
 
 ## 2. Assembling the solar panel mount
 
@@ -99,28 +99,28 @@ a 5 x 18'' stainless steel sheet, and the solar panel will be attached to the mo
 
   * Bend the plate upwards along the upper fold line.
 
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_201135.jpg" width="300">
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_201220.jpg" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_201135.jpg" width="385">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_201220.png" width="215">
 
   * Repeat this process with the bottom fold line. The bent solar panel
     should resemble the schematic in _Figure 3_.
 
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_202130.jpg" width="300">
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_202314.jpg" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_202130.jpg" width="385">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_202314.png" width="215">
 
   * After bending, trim the extra material from the bottom of the mounting
     plate using a saw or a set of tin snips. Extra material is indicated by the
     hatched region in _Figure 2_).
 
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_202522.jpg" width="300">
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_203044.jpg" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_202522.jpg" width="385">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_203044.png" width="215">
 
 *  Fasten the solar panel to the mounting plate’s four central screw holes using
   four 4-40 thread size toothed hex nuts. The solar panel’s power cable should
   be brought through the central 1 1/16'' hole.
 
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_203444.jpg" width="300">
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_203136.jpg" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_203444.png" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_203136.png" width="300">
 
 *  Open the lid of the enclosure and place four screws in the rim, using the
   screw holes drilled beforehand. The head of the screws should be on the inside
