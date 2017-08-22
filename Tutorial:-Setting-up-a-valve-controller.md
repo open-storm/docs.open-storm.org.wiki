@@ -6,7 +6,7 @@ This tutorial requires preliminary knowledge of sending digital output signals f
 
 Reading the position of the actuator for feedback control is not covered in this tutorial---please see [Reading an analog sensor](https://github.com/open-storm/docs.open-storm.org/wiki/Tutorial:-Reading-an-analog-sensor). To get familiar with the potentiometer, connect the Blue wire (Position Signal) to the Analog input wire terminal; connect the White wire to V+; and the Yellow wire to GND. Try switching the White and Yellow wires and observing the change in output.
 
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig1.png" alt="fig1" style="width: 300px;"/>
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig1.png" width="300">
 
 **[Fig. 1] Circuit diagram of potentiometer for feedback control.**
 
@@ -14,7 +14,7 @@ Reading the position of the actuator for feedback control is not covered in this
 
 The first core component of remotely controlling a valve is the motorized actuator. In the case of a gate valve, a linear actuator is used to raise and lower the gate. This document will focus on controlling a linear actuator for a gate valve. The process for a butterfly valve is similar.
 
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig2.png" alt="fig2" style="width: 300px;"/>
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig2.png">
 
 **[Fig. 2] A linear actuator. https://www.servocity.com/sda8-67**
 
@@ -24,7 +24,7 @@ To extend the actuator, apply a voltage across the power wires by:
 
 Reversing the connection will cause the actuator to retract.
 
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig3.png" alt="fig3" style="width: 300px;"/>
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig3.png">
 
 **[Fig. 3] Example wiring of the linear actuator.**
 
@@ -33,8 +33,8 @@ Reversing the connection will cause the actuator to retract.
 
 The second core component of controlling a valve is a mechanical relay. By using a relay, the process of connecting the Power Wires to a battery can be done electronically.  
 
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig4a.png" alt="fig4a" style="width: 300px;"/>
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig4b.png" alt="fig4b" style="width: 300px;"/>
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig4a.png" width="400">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig4b.png" width="400">
 
 **[Fig. 4] 12 Volt DC Relay (Left) and Relay circuit diagram (Right)**
 
@@ -76,8 +76,8 @@ First, we start with a pre-biased transistor, which is a transistor with built-i
 - Connect the Base pin (B) to the signal pin from the microcontroller
 - Connect the Emitter pin (E) to Ground / the negative pin of the battery.
 
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig7a.png" alt="fig7a" style="width: 300px;"/>
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig7b.png" alt="fig7b" style="width: 300px;"/>
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig7a.png" width="400">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/valve_tutorial/fig7b.png" width="400">
 
 **[Fig. 7] A previous prototype board with external resistors. Top view (Left) and Bottom view (Right)**
 
