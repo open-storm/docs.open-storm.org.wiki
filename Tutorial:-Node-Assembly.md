@@ -43,10 +43,10 @@ calipers and a drawing utensil.
 
 <img src="https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/case_side_view.png" width="300">
 
-**[Fig. 1]** _Bottom and side views of the enclosure with relevant dimensions. The
-  bottom view shows the locations of the rim screw holes (1/8'' drill bit), the
-  gland hole (1/2'' drill bit), and the hole for the Maxbotix depth sensor (1
-  1/16'' hole saw arbor)._
+> (Case views) Schematics show bottom and side views of the enclosure with relevant dimensions. The
+bottom view shows the locations of the rim screw holes (1/8'' drill bit), the
+gland hole (1/2'' drill bit), and the hole for the Maxbotix depth sensor (1
+1/16'' hole saw arbor).
 
 In this step, the holes for the cable glands and sensors will be drilled into
 the bottom of the enclosure. Depending on how many sensors are used, the number of drill
@@ -63,18 +63,18 @@ Prepare a drill jig that templates the location of the sensor and gland holes in
 *  Next, use a 1 1/16'' drill bit to drill the hole for the ultrasonic depth sensor.
 *  Fasten the PG7 glands to their corresponding holes.
 
-After drilling, the enclosure should appear as in _Figure 1_.
+After drilling, the enclosure should appear as in the image below.
 
 <img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190915.jpg" width="300">
 
 ## Assembling the solar panel mount
 
-![Panel mount: flat](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/panel_mount_flat.png)
-
-**[Figure 2]** _The solar panel mount before cutting._
-
 In this step, the solar panel mount will be constructed by drilling and bending
 a 5 x 18'' stainless steel sheet, and the solar panel will be attached to the mount.
+
+![Panel mount: flat](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/panel_mount_flat.png)
+
+> (Solar panel mount) Schematic shows the solar panel mount before cutting and bending. The hatched portion is cut from the final mount.
 
 * Using a permanent marker, mark the fold lines and drill holes on the steel
   mounting plate according to the schematic shown in _Figure 2_. The
@@ -105,17 +105,28 @@ a 5 x 18'' stainless steel sheet, and the solar panel will be attached to the mo
   * Repeat this process with the bottom fold line. The bent solar panel
     should resemble the schematic in _Figure 3_.
 
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_202130.jpg" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_202314.jpg" width="300">
+
   * After bending, trim the extra material from the bottom of the mounting
     plate using a saw or a set of tin snips. Extra material is indicated by the
     hatched region in _Figure 2_).
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_202522.jpg" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_203044.jpg" width="300">
 
 *  Fasten the solar panel to the mounting plate’s four central screw holes using
   four 4-40 thread size toothed hex nuts. The solar panel’s power cable should
   be brought through the central 1 1/16'' hole.
 
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_203444.jpg" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_203136.jpg" width="300">
+
 *  Open the lid of the enclosure and place four screws in the rim, using the
   screw holes drilled beforehand. The head of the screws should be on the inside
   of the lid.
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_203603.jpg" width="600">
 
 *  Close the lid of the enclosure.
 
@@ -126,18 +137,22 @@ a 5 x 18'' stainless steel sheet, and the solar panel will be attached to the mo
 *  Next, fasten the screws on the bottom side of the rim to the lower face of the
   solar panel mount using hex nuts.
 
-The solar panel mount should now be attached to the enclosure as shown in Figure \ref{panel_mount_on_enclosure}.
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160415_200646.jpg" width="600">
+
+The solar panel mount should now be attached to the enclosure.
 
 <img src="https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/panel_mount_bent.png" width="275">
 <img src="https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/panel_mount_on_enclosure.png" width="325">
 
-**[Fig. 4]** _Left: Solar panel mount after bending. Right: Panel mount on enclosure_
+> (Panel mount views) _Left: Solar panel mount after bending. Right: Panel mount on enclosure_
 
 ## Preparing the solar charger
 
 In this step, the solar charging system (including the battery, solar panel, and
 charge controller) is assembled and attached to the enclosure. The completed
-solar charger (without battery) can be seen in Figure \ref{charge_controller}.
+solar charger (without battery) can be seen below.
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_191546.jpg">
 
 * Solder the capacitor to the solar charge controller, taking care to match
   polarities.
@@ -156,7 +171,9 @@ solar charger (without battery) can be seen in Figure \ref{charge_controller}.
 
 In this step, the breakout board and the Maxbotix depth sensor will be
 assembled. The assembled breakout board with the cellular module, solar charger
-and depth sensor attached can be seen in Figure \ref{breakout_board}.
+and depth sensor attached can be seen below.
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_191556.jpg"> 
 
 * On the back side of the board, solder a jumper cable between the
   ''JP3 VDD'' pin and the ''V\_TELIT'' pin.
@@ -236,9 +253,9 @@ firmware.
   * Using a PSoC programmer, flash the breakout board with the provided
     firmware.
 
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160414_171316.jpg" width="200">
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190959.jpg" width="200">
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160415_200851.jpg" width="200">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160414_171316.jpg" width="600">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190959.jpg" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160415_200851.jpg" width="300">
 
 If the device is assembled and programmed correctly, a blue LED should begin
 flashing to indicate that the device is awake. After the LED flashes, the board
