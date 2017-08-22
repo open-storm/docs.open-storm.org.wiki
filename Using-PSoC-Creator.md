@@ -1,3 +1,5 @@
+This guide assumes that the user has the `perfect-cell` board, which can be found [https://github.com/open-storm/open-storm-hardware](here).
+
 ## Downloading PSoC Creator
 
 First, download and install [PSoC Creator 4.1](http://www.cypress.com/products/psoc-creator-integrated-design-environment-ide) from Cypress' website.
