@@ -1,4 +1,4 @@
-This guide assumes that the user has the `perfect-cell` board, which can be found [https://github.com/open-storm/open-storm-hardware](here).
+This guide assumes that the user has the `perfect-cell` board, which can be found here: https://github.com/open-storm/open-storm-hardware.
 
 ## Downloading PSoC Creator
 
