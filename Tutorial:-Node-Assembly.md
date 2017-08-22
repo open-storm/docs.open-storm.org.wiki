@@ -254,8 +254,8 @@ firmware.
     firmware.
 
 <img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160414_171316.jpg" width="600">
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190959.jpg" width="300">
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160415_200851.jpg" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190959.png" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160415_200851.png" width="300">
 
 If the device is assembled and programmed correctly, a blue LED should begin
 flashing to indicate that the device is awake. After the LED flashes, the board
