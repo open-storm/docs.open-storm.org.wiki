@@ -34,11 +34,14 @@ calipers and a drawing utensil.
 
 * After marking the drill hole locations, use a 1/8'' drill bit to drill each of the four rim hole locations.
 
-### Preparing the sensor and cable holes}
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190656.jpg" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190848.jpg" width="300">
 
-<img src="https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/case_bottom_view.png" width="400">
+### Preparing the sensor and cable holes
 
-<img src="https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/case_side_view.png" width="400">
+<img src="https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/case_bottom_view.png" width="300">
+
+<img src="https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/case_side_view.png" width="300">
 
 **[Fig. 1]** _Bottom and side views of the enclosure with relevant dimensions. The
   bottom view shows the locations of the rim screw holes (1/8'' drill bit), the
@@ -61,6 +64,8 @@ Prepare a drill jig that templates the location of the sensor and gland holes in
 *  Fasten the PG7 glands to their corresponding holes.
 
 After drilling, the enclosure should appear as in _Figure 1_.
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190915.jpg" width="300">
 
 ## Assembling the solar panel mount
 
@@ -94,6 +99,9 @@ a 5 x 18'' stainless steel sheet, and the solar panel will be attached to the mo
 
   * Bend the plate upwards along the upper fold line.
 
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_201135.jpg" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_201220.jpg" width="300">
+
   * Repeat this process with the bottom fold line. The bent solar panel
     should resemble the schematic in _Figure 3_.
 
@@ -120,8 +128,8 @@ a 5 x 18'' stainless steel sheet, and the solar panel will be attached to the mo
 
 The solar panel mount should now be attached to the enclosure as shown in Figure \ref{panel_mount_on_enclosure}.
 
-<img src="https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/panel_mount_bent.png" width="300">
-<img src="https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/panel_mount_on_enclosure.png" width="400">
+<img src="https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/panel_mount_bent.png" width="275">
+<img src="https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/panel_mount_on_enclosure.png" width="325">
 
 **[Fig. 4]** _Left: Solar panel mount after bending. Right: Panel mount on enclosure_
 
@@ -227,6 +235,10 @@ firmware.
 
   * Using a PSoC programmer, flash the breakout board with the provided
     firmware.
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160414_171316.jpg" width="200">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190959.jpg" width="200">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160415_200851.jpg" width="200">
 
 If the device is assembled and programmed correctly, a blue LED should begin
 flashing to indicate that the device is awake. After the LED flashes, the board
