@@ -39,6 +39,12 @@ calipers and a drawing utensil.
 
 ### 1b. Preparing the sensor and cable holes
 
+In this step, the holes for the cable glands and sensors will be drilled into
+the bottom of the enclosure. Depending on how many sensors are used, the number of drill
+holes may change. For this example, we will drill one gland hole (for the solar
+panel power cable), and one large hole for mounting the maxbotix sensor. This
+step may be made easier by preparing a "drill jig" using a metal plate.
+
 <a href="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/case_bottom_view.png"><img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/case_bottom_view.png" width="300"></a>
 <a href="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/case_side_view.png"><img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/case_side_view.png" width="300"></a>
 
@@ -46,12 +52,6 @@ calipers and a drawing utensil.
 bottom view shows the locations of the rim screw holes (1/8'' drill bit), the
 gland hole (1/2'' drill bit), and the hole for the Maxbotix depth sensor (1
 1/16'' hole saw arbor).
-
-In this step, the holes for the cable glands and sensors will be drilled into
-the bottom of the enclosure. Depending on how many sensors are used, the number of drill
-holes may change. For this example, we will drill one gland hole (for the solar
-panel power cable), and one large hole for mounting the maxbotix sensor. This
-step may be made easier by preparing a "drill jig" using a metal plate.
 
 Prepare a drill jig that templates the location of the sensor and gland holes. Place the jig flush with the bottom face of the enclosure, such that the bottom edge of the jig is resting on the "foot" of the enclosure, and the lateral edges of the jig align with the seams of the enclosure. The center points of the drill holes can now be marked using the jig as a template.
 
