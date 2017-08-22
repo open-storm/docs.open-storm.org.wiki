@@ -35,7 +35,7 @@ calipers and a drawing utensil.
 * After marking the drill hole locations, use a 1/8'' drill bit to drill each of the four rim hole locations.
 
 <a href="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190656.jpg"><img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190656.jpg" width="300"></a>
-<a href="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190656.jpg"><img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190848.jpg" width="300"></a>
+<a href="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190848.jpg"><img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190848.jpg" width="300"></a>
 
 ### 1b. Preparing the sensor and cable holes
 
