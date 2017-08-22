@@ -37,7 +37,7 @@ calipers and a drawing utensil.
 <img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190656.jpg" width="300">
 <img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190848.jpg" width="300">
 
-### Preparing the sensor and cable holes
+### 1b. Preparing the sensor and cable holes
 
 <img src="https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/case_bottom_view.png" width="300">
 
@@ -65,9 +65,9 @@ Prepare a drill jig that templates the location of the sensor and gland holes in
 
 After drilling, the enclosure should appear as in the image below.
 
-<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190915.jpg" width="300">
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_190915.jpg" width="600">
 
-## Assembling the solar panel mount
+## 2. Assembling the solar panel mount
 
 In this step, the solar panel mount will be constructed by drilling and bending
 a 5 x 18'' stainless steel sheet, and the solar panel will be attached to the mount.
@@ -146,7 +146,7 @@ The solar panel mount should now be attached to the enclosure.
 
 > (Panel mount views) _Left: Solar panel mount after bending. Right: Panel mount on enclosure_
 
-## Preparing the solar charger
+## 3. Preparing the solar charger
 
 In this step, the solar charging system (including the battery, solar panel, and
 charge controller) is assembled and attached to the enclosure. The completed
@@ -167,7 +167,7 @@ solar charger (without battery) can be seen below.
   cable.
 * After pulling the power cable through the gland, attach the negative and positive ends of the wire to the 2.1mm plug-to-screw terminal block.
 
-## Preparing the board and sensors
+## 4. Preparing the board and sensors
 
 In this step, the breakout board and the Maxbotix depth sensor will be
 assembled. The assembled breakout board with the cellular module, solar charger
@@ -191,7 +191,7 @@ and depth sensor attached can be seen below.
   * Solder a red wire to Pin 6 (the positive power pin, V+).
   * Solder a black wire to Pin 7 (the DC return pin, GND).
 
-## Final assembly
+## 5. Final assembly
 
 In this step, the components prepared in the previous steps are combined to form
 the complete sensor node: (i) components are mounted to the enclosure, (ii)
