@@ -54,7 +54,7 @@ holes may change. For this example, we will drill one gland hole (for the solar
 panel power cable), and one large hole for mounting the maxbotix sensor. This
 step may be made easier by preparing a "drill jig" using a metal plate.
 
-Prepare a drill jig that templates the location of the sensor and gland holes in accordance with the schematic shown in _Figure 1_. Place the jig flush with the bottom face of the enclosure, such that the bottom edge of the jig is resting on the "foot" of the enclosure, and the lateral edges of the jig align with the seams of the enclosure. The center points of the drill holes can now be marked using the jig as a template.
+Prepare a drill jig that templates the location of the sensor and gland holes. Place the jig flush with the bottom face of the enclosure, such that the bottom edge of the jig is resting on the "foot" of the enclosure, and the lateral edges of the jig align with the seams of the enclosure. The center points of the drill holes can now be marked using the jig as a template.
 
 * Place the enclosure on a tabletop with the lid facing up and the latch on
   the right side. Using the drill jig, mark the center points of each drill hole location.
@@ -77,7 +77,7 @@ a 5 x 18'' stainless steel sheet, and the solar panel will be attached to the mo
 > (Solar panel mount) Schematic shows the solar panel mount before cutting and bending. The hatched portion is cut from the final mount.
 
 * Using a permanent marker, mark the fold lines and drill holes on the steel
-  mounting plate according to the schematic shown in _Figure 2_. The
+  mounting plate according to the **solar panel mount schematic**. The
   uppermost fold line should be drawn 1'' from the top edge of the plate, while
   the bottom fold line should be drawn 9 3/4'' from the top edge of the plate.
 
@@ -102,15 +102,14 @@ a 5 x 18'' stainless steel sheet, and the solar panel will be attached to the mo
 <img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_201135.jpg" width="385">
 <img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_201220.png" width="215">
 
-  * Repeat this process with the bottom fold line. The bent solar panel
-    should resemble the schematic in _Figure 3_.
+  * Repeat this process with the bottom fold line.
 
 <img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_202130.jpg" width="385">
 <img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_202314.png" width="215">
 
   * After bending, trim the extra material from the bottom of the mounting
     plate using a saw or a set of tin snips. Extra material is indicated by the
-    hatched region in _Figure 2_).
+    hatched region in the **solar panel mount schematic**).
 
 <img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_202522.jpg" width="385">
 <img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/20160413_203044.png" width="215">
