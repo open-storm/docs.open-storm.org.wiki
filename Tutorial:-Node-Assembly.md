@@ -39,9 +39,9 @@ calipers and a drawing utensil.
 
 ### 1b. Preparing the sensor and cable holes
 
-<a href="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/case_bottom_view.png"><img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/case_bottom_view.png" width="300"></a>
+<a href="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/case_bottom_view.png"><img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/case_bottom_view.png" width="295"></a>
 
-<a href="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/case_side_view.png"><img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/case_side_view.png" width="300"></a>
+<a href="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/case_side_view.png"><img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/case_side_view.png" width="295"></a>
 
 > (Case views) Schematics show bottom and side views of the enclosure with relevant dimensions. The
 bottom view shows the locations of the rim screw holes (1/8'' drill bit), the
