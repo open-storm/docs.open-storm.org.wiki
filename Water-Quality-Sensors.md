@@ -20,19 +20,19 @@
 
 
 ## Introduction
-Open-storm node supports the following wq sensors manufactured from atlas scientific
+Open-storm board supports the following water quality sensors manufactured from atlas scientific
 1. Ph
 2. Conductivity
 3. Dissloved oxygen
 4. Oxidation reduction potential
 5. Temperature
 
-## Feild Deployments in Ann Arbor, MI
+## Field Deployments in Ann Arbor, MI
 
 
 Mallets Creek             |  County Farm Park
 :-------------------------:|:-------------------------:
-![mallets](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/water_quality/mallet_creek.JPG) |  ![cfp](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/water_quality/cfp.JPG)
+![mallets](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/water_quality/mallet_creek.JPG) |  ![cfp](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/water_quality/cfp_1.JPG)
 
 
 
@@ -78,15 +78,17 @@ Mallets Creek             |  County Farm Park
 | Ph Probe                                                                                   | 1       | https://www.atlas-scientific.com/product_pages/probes/ph_probe.html                  | $72.00          | ![php](https://www.atlas-scientific.com/_images/large_images/probes/ph_box.png)                                                             |
 | Temperature Probe                                                                          | 1       | https://www.atlas-scientific.com/product_pages/probes/pt1000.html                    | $36.00          | ![tempp](https://www.atlas-scientific.com/_images/large_images/probes/pt1000-bnc.png)                                                       |
                                                                                       
-Additionally calibration solutions for the water quality sensors can be purchased from atlas scientific.
+Additionally water quality sensors would need the calibration liquids from atlas scientific.
 
 ## Circuit
-Each water quality sensor has three parts,
-1. Probe 
+
+Water quality sensor has three components 
+
+1. Probe (water quality sensor)
 2. EZO Isolation board
 3. Circuit board
 
-Probe in immeresed in water, where it takes a measure a particular attribute. This reported from the probe as voltage (a analog reading). This analog reading is coverted into a digital reading by the circuit board. This circuit board would differ for each probe. If coax cable (which transmitts the analog reading from the probe) is not properly connected, the readings reported by the circuit might be significantly skewed. Hence atlas scientific advices the use of circuit isolation boards to prevent such mishaps.
+Probe (i.e sensor) in immersed in water, where it measures a particular attribute. This reading is reported from the probe as voltage (a analog reading) . This analog reading is converted into a digital reading by the circuit board. Circuit board would differ for each probe. If coax cable (which transmits the analog reading from the probe to the board) is not properly connected, the readings reported might be significantly skewed. It is advised to use a isolation board. Isolation 
 
 5 water quality sensors are connected in parallel to the board, even though they are powered using 3 different pins on the board.
 
