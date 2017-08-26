@@ -73,7 +73,7 @@ a 5 x 18'' stainless steel sheet, and the solar panel will be attached to the mo
 
 <a href="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/panel_mount_flat.png"><img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/assembly_tutorial/panel_mount_flat.png"></a>
 
-> (Solar panel mount) Schematic shows the solar panel mount before cutting and bending. The hatched portion is cut from the final mount.
+> (Solar panel mount) Schematic shows the solar panel mount before cutting and bending. The hatched portion is cut from the final mount. **TODO: LATERAL DIMENSIONS OF INNER SCREW HOLES ARE WRONG!**
 
 * Using a permanent marker, mark the fold lines and drill holes on the steel
   mounting plate according to the **solar panel mount schematic**. The
