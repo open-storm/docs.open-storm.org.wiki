@@ -159,6 +159,13 @@ The following **inbound ports** need to be opened on the EC2 instance security g
     <td>3000</td>
     <td>0.0.0.0/0</td>
   </tr>
+  <tr>
+    <td>Custom TCP Rule</td>
+    <td>Influxdb backups</td>
+    <td>TCP</td>
+    <td>8080</td>
+    <td>0.0.0.0/0</td>
+  </tr>
 </table>
 
 The following **outbound ports** also need to be opened.
@@ -176,6 +183,13 @@ The following **outbound ports** also need to be opened.
     <td>Kapacitor: Slack</td>
     <td>TCP</td>
     <td>443</td>
+    <td>0.0.0.0/0</td>
+  </tr>
+  <tr>
+    <td>Custom TCP Rule</td>
+    <td>Influxdb backups</td>
+    <td>TCP</td>
+    <td>8080</td>
     <td>0.0.0.0/0</td>
   </tr>
 </table>
