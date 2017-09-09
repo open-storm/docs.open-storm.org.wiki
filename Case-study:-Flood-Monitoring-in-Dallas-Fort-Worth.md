@@ -4,42 +4,59 @@ When comparing the stage response of deployed sensor nodes with measured precipi
 
 ### Gage response, 2016-05-30
 
-![Gages 5/30](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw_gages_20160530.png)
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw_gages_20160530.png" width="600">
 
 ### Gage response 2016-06-11
 
-![Gages 6/11](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw_gages_20160611.png)
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw_gages_20160611.png" width="600">
 
 ### Gage response 2016-07-04
 
-![Gages 7/4](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw_gages_20160704.png)
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw_gages_20160704.png" width="600">
 
 ### Gage response 2016-08-18
 
-![Gages 7/4](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw_gages_20160818.png)
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw_gages_20160818.png" width="600">
 
 ## Sensor nodes detect spatiotemporal patterns in rainfall that would otherwise not be observed
 
 ### Storm event on 2016-06-11
 
 #### DFW002
-![DFW002 2016-06-11](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw002_20160611.png)
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw002_20160611.png" width="600">
+
 #### DFW005
-![DFW005 2016-06-11](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw005_20160611.png)
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw005_20160611.png" width="600">
+
 #### DFW006
-![DFW006 2016-06-11](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw006_20160611.png)
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw006_20160611.png" width="600">
+
 #### DFW009
-![DFW009 2016-06-11](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw009_20160611.png)
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw009_20160611.png" width="600">
 
 ### Storm event on 2016-06-11
+
 #### DFW000
-![DFW000 2016-07-04](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw000_20160704.png)
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw000_20160704.png" width="600">
+
 #### DFW002
-![DFW002 2016-07-04](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw002_20160704.png)
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw002_20160704.png" width="600">
+
 #### DFW005
-![DFW005 2016-07-04](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw005_20160704.png)
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw005_20160704.png" width="600">
+
 #### DFW006
-![DFW006 2016-07-04](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw006_20160704.png)
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw006_20160704.png" width="600">
+
 #### DFW009
-![DFW009 2016-07-04](https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw009_20160704.png)
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw009_20160704.png" width="600">
 
