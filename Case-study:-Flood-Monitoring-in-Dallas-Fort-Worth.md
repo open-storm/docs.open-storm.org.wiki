@@ -30,6 +30,8 @@ To test whether or not the sensor nodes are actually resolving stream stage at p
 
 ## Sensor nodes detect spatiotemporal patterns in rainfall that would otherwise not be observed
 
+Sensor node stage readings match closely with spatially-explicit rainfall field estimates. The plots below show the estimated rainfall along with the stage response for each sensor node. The top plots show the total rainfall over the catchment in dark blue (as given by the radar data), along with a moving average of the rainfall in light blue (which simulates the runoff response). The bottom plot shows the depth detected by the sensor node. It can be seen that the depth matches with the rainfall input much better than with the initial gage-based measurement.
+
 ### Storm event on 2016-06-11
 
 #### DFW002
