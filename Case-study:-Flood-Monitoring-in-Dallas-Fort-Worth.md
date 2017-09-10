@@ -28,6 +28,19 @@ The following plots show the stage response of deployed sensor nodes with respec
 
 To test whether or not the sensor nodes are actually resolving stream stage at previously undetected resolutions, we generate spatially-explicit estimates of catchment-scale rainfall for each sensor node over two storm events. Catchments are first delineated for five different sensor nodes. Next, estimates of rainfall field intensity are obtained using NEXRAD-III radar products. These rainfall field estimates are joined to the delineated catchments for two storm events---one on 6/11/2016 and one on 7/4/2016.
 
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/catchment_dfw000.png" width="600">
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/catchment_dfw002.png" width="600">
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/catchment_dfw005.png" width="600">
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/catchment_dfw006.png" width="600">
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/catchment_dfw009.png" width="600">
+
+<img src="https://s3.us-east-2.amazonaws.com/open-storm-wiki/img/case_study_dfw/dfw_catchments.png" width="600">
+
+
 ## Sensor nodes detect spatiotemporal patterns in rainfall that would otherwise not be observed
 
 Sensor node stage readings match closely with spatially-explicit rainfall field estimates. The plots below show the estimated rainfall along with the stage response for each sensor node. The top plots show the total rainfall over the catchment in dark blue (as given by the radar data), along with a moving average of the rainfall in light blue (which simulates the runoff response). The bottom plot shows the depth detected by the sensor node. It can be seen that the depth matches with the rainfall input much better than with the initial gage-based measurement.
