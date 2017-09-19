@@ -27,8 +27,3 @@ in **main.c** is shown below:
 
 
 ![Main](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/main_diagram.svg)
-
-The main loop can be broken down into 4 distinct subroutines:
-
-* [Identity updater](https://github.com/open-storm/docs.open-storm.org/wiki/Update-system#identity-updates)
-* [Parameter updater](https://github.com/open-storm/docs.open-storm.org/wiki/Update-system#parameter-updates)
