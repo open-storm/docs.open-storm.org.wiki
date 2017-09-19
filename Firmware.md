@@ -23,7 +23,7 @@ sensor node.
 ## Main loop
 
 The sensor node's main routine (as implemented
-in **main.c** is shown below:
+in **main.c**) is shown below:
 
 
 ![Main](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/main_diagram.svg)
