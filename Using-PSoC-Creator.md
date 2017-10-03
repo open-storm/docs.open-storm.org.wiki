@@ -10,7 +10,7 @@ When prompted, choose the 'complete' installation.
 
 To program the device, you will need a programmer. You can use the [Cypress Miniprog3](http://www.cypress.com/documentation/development-kitsboards/cy8ckit-002-psoc-miniprog3-program-and-debug-kit) to program and debug the device.
 
-The [Cypress prototyping kit](http://www.cypress.com/documentation/development-kitsboards/cy8ckit-059-psoc-5lp-prototyping-kit-onboard-programmer-and) is a cheaper option. However, using this solution will require some soldering.
+The [Cypress prototyping kit](http://www.cypress.com/documentation/development-kitsboards/cy8ckit-059-psoc-5lp-prototyping-kit-onboard-programmer-and) is a cheaper option. However, using this solution will require some soldering. Simply cut the board along the perforation, and then solder leads into the solder pads for the 5-pin connector.
 
 ## Downloading the firmware
 
