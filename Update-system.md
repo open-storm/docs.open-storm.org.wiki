@@ -69,6 +69,13 @@ Parameter updates are used to change the long-term behavior of a sensor node by 
 
 ![Parameter update subsystem](https://s3.us-east-2.amazonaws.com/mdbartos-img/open-storm/param_diagram.svg)
 
+
+An example query is given below:
+
+```
+  SELECT last(value) from <measurement_name> WHERE node_id='<NODE_ID>'
+```
+
 ## Remote triggers
 
 The remote trigger subsystem allows attached devices (like valve actuators) to
