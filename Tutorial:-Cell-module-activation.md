@@ -233,3 +233,8 @@ OK
 AT#SH=1
 OK
 ```
+
+To enable the LED output for Telit DE910-DUAL modules, run the following command:
+```
+send_at_command("AT#GPIO=1,1,2")
+```
