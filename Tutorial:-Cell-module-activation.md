@@ -71,6 +71,8 @@ When cell modules are first powered on, they will likely need to perform hands-f
 #900        # DM Client ready
 ```
 
+For additional notification codes, see page 20 of the [SocketModem Guide](https://www.multitech.com/documents/publications/manuals/s000541.pdf) by Multitech
+
 Using a Python interactive session, the output should look as follows:
 
 ```python
