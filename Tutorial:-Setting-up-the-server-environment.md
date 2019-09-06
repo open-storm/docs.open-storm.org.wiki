@@ -73,13 +73,13 @@ Now we need to edit the /etc/fstab file. The easiest way to do this is to use [v
 * when done typing, press esc to exit editing mode
 * exit vim using :wq (this also saves the document).
 
-Open /etc/fstab file in vim.
+Open the /etc/fstab file in vim.
 
 ```sudo vim /etc/fstab```
 
 Add the following line to enable mount on boot:
 
-```/dev/xvdf       /data   ext4    defaults,nofail,nobootwait        0       2```
+`/dev/xvdf       /data   ext4    defaults,nofail,nobootwait        0       2`
 
 Save and exit out of vim. Now we are ready to mount the volume based on the configuration we just input to /etc/fstab.
 
