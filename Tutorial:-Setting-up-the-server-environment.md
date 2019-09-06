@@ -55,14 +55,16 @@ Connect to your EC2 instance and use the command lsblk to check whether your vol
 
 Once confirming your EBS volume is attached, execute the following commands:
 
-```#### Enable elastic block store at mount point /data
+```
+#### Enable elastic block store at mount point /data
 #### This assumes you have an EMPTY elastic block store attached at /sdf
 #### Do not do this if the elastic block store has data on it!
 
 sudo mkfs -t ext4 /dev/xvdf
 sudo mkdir /data
 sudo mount /dev/xvdf /data
-sudo cp /etc/fstab /etc/fstab.orig```
+sudo cp /etc/fstab /etc/fstab.orig
+```
 
 Now we need to edit the /etc/fstab file. The easiest way to do this is to use [vim](https://en.wikipedia.org/wiki/Vim_(text_editor)), a built-in command line text editor. If you don't know anything about vim, you might want to look at [The Linux Command Line](http://www.linuxcommand.org/tlcl.php/) Chapter 12, which offers a "Gentle Introduction" to vi, the predecessor of vim (for our purposes, vi and vim are interchangeable). For your reference, below we have listed all of the vim commands you will need here:
 
@@ -91,8 +93,8 @@ Notes:
 We now have our server environment set up on the AWS end, it is time to install Influxdb! Got to [https://portal.influxdata.com/downloads/](https://portal.influxdata.com/downloads/) and follow the instructions to install on a Linux system. Remember, your AMI choice determines which set of instructions you should follow. Amazon Linux will work with the RedHat & Centos download instructions, while the Ubuntu Linux AMI will work with the Ubuntu & Debian download instructions. 
 
 Once downloaded, you need to configure the influxdb directory  with the following commands:
-
-```#### Set up influxdb write directory
+```
+#### Set up influxdb write directory
 sudo mkdir /data/influxdb
 sudo chown influxdb:influxdb /data/influxdb
 sudo mkdir /data/influxdb/data
@@ -100,15 +102,16 @@ sudo mkdir /data/influxdb/wal
 sudo mkdir /data/influxdb/meta
 sudo chown influxdb:influxdb /data/influxdb/data
 sudo chown influxdb:influxdb /data/influxdb/wal
-sudo chown influxdb:influxdb /data/influxdb/meta```
+sudo chown influxdb:influxdb /data/influxdb/meta
+```
 
 We need to use vim once again to make a few edits in the influxdb config file:
 
 ```sudo vim /etc/influxdb/influxdb.conf```
 
 Make the following changes:
-
-```"""
+```
+"""
 [meta]
   dir = "/data/influxdb/meta"
 
@@ -117,7 +120,8 @@ Make the following changes:
 [data]
   dir = "/data/influxdb/data"
   wal-dir = "/data/influxdb/wal"
-"""```
+"""
+```
 
 Start the influx service with:
 
