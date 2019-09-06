@@ -41,7 +41,7 @@ Notes:
 * If you are unfamiliar with the Linux command line, this free ebook - [The Linux Command Line](http://www.linuxcommand.org/tlcl.php/) by William Shotts - serves as a good overview and reference.
 * A really common error: Make sure your private key permissions are 0400, not 0777. If the permissions are wrong, you will get an [Error: Unprotected Private Key File](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#troubleshoot-unprotected-key) message. You can fix this error with the following line of code ("/path/my-key-pair.pem" is replaced by the actual file path and name of your key pair .pem file). 
 
-chmod 400 /path/my-key-pair.pem
+```chmod 400 /path/my-key-pair.pem```
 
 * On your first time connecting, you may be asked to update [yum](https://www.wisegeek.com/what-is-yum.htm) by typing "sudo yum update". Do this, then type 'y' when prompted to accept changes.
 
@@ -55,14 +55,14 @@ Connect to your EC2 instance and use the command lsblk to check whether your vol
 
 Once confirming your EBS volume is attached, execute the following commands:
 
-#### Enable elastic block store at mount point /data
+```#### Enable elastic block store at mount point /data
 #### This assumes you have an EMPTY elastic block store attached at /sdf
 #### Do not do this if the elastic block store has data on it!
 
 sudo mkfs -t ext4 /dev/xvdf
 sudo mkdir /data
 sudo mount /dev/xvdf /data
-sudo cp /etc/fstab /etc/fstab.orig
+sudo cp /etc/fstab /etc/fstab.orig```
 
 Now we need to edit the /etc/fstab file. The easiest way to do this is to use [vim](https://en.wikipedia.org/wiki/Vim_(text_editor)), a built-in command line text editor. If you don't know anything about vim, you might want to look at [The Linux Command Line](http://www.linuxcommand.org/tlcl.php/) Chapter 12, which offers a "Gentle Introduction" to vi, the predecessor of vim (for our purposes, vi and vim are interchangeable). For your reference, below we have listed all of the vim commands you will need here:
 
@@ -73,15 +73,15 @@ Now we need to edit the /etc/fstab file. The easiest way to do this is to use [v
 
 Open /etc/fstab file in vim.
 
-sudo vim /etc/fstab
+```sudo vim /etc/fstab```
 
 Add the following line to enable mount on boot:
 
-/dev/xvdf       /data   ext4    defaults,nofail,nobootwait        0       2
+```/dev/xvdf       /data   ext4    defaults,nofail,nobootwait        0       2```
 
 Save and exit out of vim. Now we are ready to mount the volume based on the configuration we just input to /etc/fstab.
 
-sudo mount -a
+```sudo mount -a```
 
 Notes:
 * Depending on the AMI (operating system template) you set up your EC2 instance as way back in step 1, your /etc/fstab file might already have some configuration parameters in it. Just add our /dev/xvdf line in as the last line. 
@@ -92,7 +92,7 @@ We now have our server environment set up on the AWS end, it is time to install 
 
 Once downloaded, you need to configure the influxdb directory  with the following commands:
 
-#### Set up influxdb write directory
+```#### Set up influxdb write directory
 sudo mkdir /data/influxdb
 sudo chown influxdb:influxdb /data/influxdb
 sudo mkdir /data/influxdb/data
@@ -100,15 +100,15 @@ sudo mkdir /data/influxdb/wal
 sudo mkdir /data/influxdb/meta
 sudo chown influxdb:influxdb /data/influxdb/data
 sudo chown influxdb:influxdb /data/influxdb/wal
-sudo chown influxdb:influxdb /data/influxdb/meta
+sudo chown influxdb:influxdb /data/influxdb/meta```
 
 We need to use vim once again to make a few edits in the influxdb config file:
 
-sudo vim /etc/influxdb/influxdb.conf
+```sudo vim /etc/influxdb/influxdb.conf```
 
 Make the following changes:
 
-"""
+```"""
 [meta]
   dir = "/data/influxdb/meta"
 
@@ -117,19 +117,19 @@ Make the following changes:
 [data]
   dir = "/data/influxdb/data"
   wal-dir = "/data/influxdb/wal"
-"""
+"""```
 
 Start the influx service with:
 
-sudo service influxdb start
+```sudo service influxdb start```
 
 ... and add the influxdb configuration path to your environment variables:
 
-INFLUXDB_CONFIG_PATH="/etc/influxdb/influxdb.conf"
+```INFLUXDB_CONFIG_PATH="/etc/influxdb/influxdb.conf"```
 
 Now reboot the server (exit and log in to AWS again) and run influxdb for the first time:
 
-influxd
+```influxd```
 
 This brings you into the Influxdb command line interface. Having already SSH-ed into the AWS command line, you are now in a CLI (influx) within a CLI (AWS) within a CLI (your terminal)! Typing "exit" will pop you up a level. To log out of everything and close your terminal, type "exit" three times.
 
