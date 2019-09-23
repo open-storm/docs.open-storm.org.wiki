@@ -125,3 +125,7 @@ While you may be familiar with using LEDs for debugging purposes, the true power
 > Note: If we had declared any variables at this point, you would be able to hover over the variable name with your mouse to reveal its current value. This functionality will prove very useful for future tutorials. 
 
 - Feel free to play around some more with the debugger before continuing. You can click the blue square Stop button to exit the debugger.
+
+## Troubleshooting
+If you have followed the tutorial to the letter and are not seeing any LED activity, it could be because you need to add a jumper pin to the board. A jumper pin needs added to the ST pins (next to the LEDs, see photo below). 
+![](https://drive.google.com/file/d/1_lomMhJdxIrB-pmt3SLcLrT03A7TqudB/view?usp=sharing)
