@@ -128,4 +128,5 @@ While you may be familiar with using LEDs for debugging purposes, the true power
 
 ## Troubleshooting
 If you have followed the tutorial to the letter and are not seeing any LED activity, it could be because you need to add a jumper pin to the board. A jumper pin needs added to the ST pins (next to the LEDs, see photo below). 
-![](https://drive.google.com/file/d/1_lomMhJdxIrB-pmt3SLcLrT03A7TqudB/view?usp=sharing)
+
+![]( https://docs.google.com/uc?id=1_lomMhJdxIrB-pmt3SLcLrT03A7TqudB)
