@@ -22,7 +22,7 @@ Notes:
 To facilitate running an Influxdb database, we will need to partition and attach some storage space using the AWS service Elastic Block Store (EBS).  Your EC2 instance is already EBS backed, meaning its root volume is an EBS volume. This volume only provides 8Gb storage, however, which is not enough for our purposes.  To enable a separate storage volume, we need to create an EBS volume and attach it to our EC2 instance. Follow Amazon's guide to [create an EBS volume](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-creating-volume.html). 
 
 Notes:
-* Size of volume: If you don't know how much storage space you need, 100 GiB is a fine starting point.
+* Size of volume: If you don't know how much storage space you need, 8 GiB is a fine starting point.
 * Availability zone: It is really important that your EBS volume is in the same availability zone as your EC2 instance, otherwise you will not be able to attach them.
 
 Next, follow the steps to [attach an EBS volume to your EC2 instance](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-attaching-volume.html).
