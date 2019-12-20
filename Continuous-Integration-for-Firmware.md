@@ -38,6 +38,7 @@ sudo docker run \
 ### Configuring jenkins on the Master instance
 
 - Run the post-installation setup wizard: https://jenkins.io/doc/book/installing/#setup-wizard
+  - In general, this step will entail visiting `http://your_jenkins_instance:8080` and following the step-by-step instructions.
 
 #### Configuring plugins
 
