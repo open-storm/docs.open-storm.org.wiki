@@ -66,7 +66,24 @@ sudo docker run \
 - Make sure that the slave node is named `klab`.
 - Make sure that the port used is static at 50000.
 
-TO DO: Setting up environment variables for agent
+#### Configuring agent
+
+- Under `Nodes -> klab -> Configure`, set the following environment variables:
+  - Environment Variable
+    - Name: CYPRJMGR
+    - Value: "C:\Program Files (x86)\Cypress\PSoC Creator\%PSOC_VER%\PSoC Creator\bin\cyprjmgr.exe"
+  - Environment Variable
+    - Name: GIT
+    - Value: "C:\Program Files\Git\cmd\git.exe"
+  - Environment Variable
+    - Name: PSOC_VER
+    - Value: 4.1
+  - Environment Variable
+    - Name: PYTHONUNBUFFERED
+    - Value: 1
+  - Environment Variable
+    - Name: PYTHONWARNINGS
+    - Value: ignore
 
 ### Miscellaneous
 
