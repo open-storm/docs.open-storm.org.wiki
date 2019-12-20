@@ -35,6 +35,36 @@ sudo docker run \
   jenkinsci/blueocean
 ```
 
+### Configuring jenkins on the Master instance
+
+- Run the post-installation setup wizard: https://jenkins.io/doc/book/installing/#setup-wizard
+
+#### Configuring plugins
+
+- Under `Manage Jenkins -> Manage Plugins -> Updates`, make sure that all plugins are up to date.
+- Under `Manage Jenkins -> Manage Plugins -> Available`, install the `Build Timestamp` plugin.
+
+#### Configuring system configuration
+
+- Under `Manage Jenkins -> Configure System -> Global properties` add the environment variable:
+  - Environment Variable
+    - Name: PYTHONWARNINGS
+    - Value: ignore
+- Under `Manage Jenkins -> Configure System -> Build-timeout Plugin > BuildStep Action`
+  - Enable BuildStep Action.
+
+#### Adding a pipeline
+
+- Under `New Item` add `GitHub Organization` with item name `open-storm`.
+  - On the following screen, use the default configuration.
+  - Use the `Scan Organization` option to detect all repositories with a JenkinsFile.
+
+### Setting up an agent
+
+- Follow these instructions to set up a "slave" node: https://wiki.jenkins.io/display/JENKINS/Step+by+step+guide+to+set+up+master+and+agent+machines+on+Windows
+- Make sure that the slave node is named `klab`.
+- Make sure that the port used is static at 50000.
+
 ### Miscellaneous
 
 Jenkins will not have access to the systemd journal by default. To give jenkins permission to access the systemd journal, use the following command:
