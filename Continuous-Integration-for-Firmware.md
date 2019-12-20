@@ -65,6 +65,8 @@ sudo docker run \
 - Make sure that the slave node is named `klab`.
 - Make sure that the port used is static at 50000.
 
+TO DO: Setting up environment variables for agent
+
 ### Miscellaneous
 
 Jenkins will not have access to the systemd journal by default. To give jenkins permission to access the systemd journal, use the following command:
