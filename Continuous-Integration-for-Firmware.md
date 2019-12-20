@@ -68,7 +68,7 @@ sudo docker run \
 
 #### Configuring agent
 
-- Under `Nodes -> klab -> Configure`, set the following environment variables:
+- Under `Nodes -> klab -> Configure`*, set the following environment variables:
   - Environment Variable
     - Name: CYPRJMGR
     - Value: ```"C:\Program Files (x86)\Cypress\PSoC Creator\%PSOC_VER%\PSoC Creator\bin\cyprjmgr.exe"```
@@ -84,6 +84,8 @@ sudo docker run \
   - Environment Variable
     - Name: PYTHONWARNINGS
     - Value: ignore
+
+* You can also visit endpoint `http://your_jenkins_instance:8080/computer/klab/`
 
 ### Miscellaneous
 
