@@ -71,10 +71,10 @@ sudo docker run \
 - Under `Nodes -> klab -> Configure`, set the following environment variables:
   - Environment Variable
     - Name: CYPRJMGR
-    - Value: `"C:\Program Files (x86)\Cypress\PSoC Creator\%PSOC_VER%\PSoC Creator\bin\cyprjmgr.exe"`
+    - Value: ```"C:\Program Files (x86)\Cypress\PSoC Creator\%PSOC_VER%\PSoC Creator\bin\cyprjmgr.exe"```
   - Environment Variable
     - Name: GIT
-    - Value: `"C:\Program Files\Git\cmd\git.exe"`
+    - Value: ```"C:\Program Files\Git\cmd\git.exe"```
   - Environment Variable
     - Name: PSOC_VER
     - Value: 4.1
