@@ -85,7 +85,7 @@ sudo docker run \
     - Name: PYTHONWARNINGS
     - Value: ignore
 
-* You can also visit endpoint `http://your_jenkins_instance:8080/computer/klab/`
+\* If you have trouble finding this menu, you can also visit endpoint `http://your_jenkins_instance:8080/computer/klab/`
 
 ### Miscellaneous
 
