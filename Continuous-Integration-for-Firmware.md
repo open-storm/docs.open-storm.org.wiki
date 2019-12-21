@@ -96,3 +96,6 @@ Jenkins will not have access to the systemd journal by default. To give jenkins 
 ### TODO:
 Dockerfile may need to be edited:
 https://stackoverflow.com/questions/52244826/jenkins-in-a-docker-container-how-do-i-install-custom-python-libraries
+
+See this guide for influxdb setup:
+https://blog.laputa.io/try-influxdb-and-grafana-by-docker-6b4d50c6a446
