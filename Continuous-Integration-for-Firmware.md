@@ -92,3 +92,7 @@ sudo docker run \
 Jenkins will not have access to the systemd journal by default. To give jenkins permission to access the systemd journal, use the following command:
 
 `sudo usermod -a -G systemd-journal jenkins`
+
+### TODO:
+Dockerfile may need to be edited:
+https://stackoverflow.com/questions/52244826/jenkins-in-a-docker-container-how-do-i-install-custom-python-libraries
