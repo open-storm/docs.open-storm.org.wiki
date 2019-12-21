@@ -44,6 +44,7 @@ sudo docker run \
 
 - Under `Manage Jenkins -> Manage Plugins -> Updates`, make sure that all plugins are up to date.
 - Under `Manage Jenkins -> Manage Plugins -> Available`, install the `Build Timestamp` plugin.
+  - Set the build timestep pattern to: `yyyy-MM-dd'T'HH:mm:ss'Z'`
 
 #### Configuring system configuration
 
