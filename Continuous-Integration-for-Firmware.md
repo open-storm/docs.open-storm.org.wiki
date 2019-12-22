@@ -1,7 +1,7 @@
 ### Spinning up the CI Server
 
 - Create a new EC2 instance running the latest version of ubuntu with greater than 10 GB allocated to the root directory (I will use 20 GB).
-- Open inbound ports 8080 and 50000
+- Open inbound ports 8080, 8086, and 50000
 
 ### Installing Jenkins on the Master instance
 - Log in to the server via ssh
@@ -65,13 +65,17 @@ sudo docker run \
 
 ### Setting up an agent
 
-- Follow these instructions to set up a "slave" node: https://wiki.jenkins.io/display/JENKINS/Step+by+step+guide+to+set+up+master+and+agent+machines+on+Windows
-- Make sure that the slave node is named `klab`.
-- Make sure that the port used is static at 50000.
+- Navigate to `Manage Jenkins -> Manage Nodes` and add a new node.
+- Specify the node type as `Permanent Agent`.
+- Make sure that the new node is named `klab`.
+- Add `klab` to Labels.
+- Set the `Remote root directory` to `C:\Jenkins\`
+- Under `Launch Method`, select `Launch agent by connecting it to the master`
+- On the agent machine (i.e. the local windows machine you are using to build the psoc project), navigate to `http://your_jenkins_instance:8080/computer/klab/` and click the orange button labeled `Launch agent from browser` to download the java app. Ensure you have the latest version of java, and then run the downloaded app.
 
 #### Configuring agent
 
-- Under `Nodes -> klab -> Configure`*, set the following environment variables:
+- Under `Nodes -> klab -> Configure`, set the following environment variables:
   - Environment Variable
     - Name: CYPRJMGR
     - Value: ```"C:\Program Files (x86)\Cypress\PSoC Creator\%PSOC_VER%\PSoC Creator\bin\cyprjmgr.exe"```
