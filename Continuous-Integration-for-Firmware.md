@@ -92,8 +92,6 @@ sudo docker run \
     - Name: PYTHONWARNINGS
     - Value: ignore
 
-\* If you have trouble finding this menu, you can also visit endpoint `http://your_jenkins_instance:8080/computer/klab/`
-
 ### Miscellaneous
 
 Jenkins will not have access to the infuxdb logs by default. To give jenkins permission to access the logs, use the following command at the host level:
