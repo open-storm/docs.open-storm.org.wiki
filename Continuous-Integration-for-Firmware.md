@@ -92,9 +92,9 @@ sudo docker run \
 
 ### Miscellaneous
 
-Jenkins will not have access to the systemd journal by default. To give jenkins permission to access the systemd journal, use the following command:
+Jenkins will not have access to the infuxdb logs by default. To give jenkins permission to access the logs, use the following command at the host level:
 
-`sudo usermod -a -G systemd-journal jenkins`
+```sudo docker exec -it <jenkins-container-name> adduser jenkins ping```
 
 ### TODO:
 Dockerfile may need to be edited:
