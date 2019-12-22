@@ -102,3 +102,6 @@ https://stackoverflow.com/questions/52244826/jenkins-in-a-docker-container-how-d
 
 See this guide for influxdb setup:
 https://blog.laputa.io/try-influxdb-and-grafana-by-docker-6b4d50c6a446
+
+See this guide for setting up agent:
+https://stackoverflow.com/questions/40340097/there-is-no-launch-agent-via-java-web-start-option-in-my-jenkins-when-i-adding
